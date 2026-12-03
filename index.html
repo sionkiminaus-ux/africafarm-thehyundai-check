@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>더현대 현장 체크</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap">
+<style>
+:root{--bg:#f6f4ee;--card:#fff;--ink:#1d211c;--sub:#6b6f66;--line:#e3e0d6;--acc:#2f6b3a;--warn:#b5651d;--tag:#eef3ea}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151714;--card:#1f221e;--ink:#eceee8;--sub:#a3a79c;--line:#33372f;--acc:#8fc79a;--warn:#e7a35f;--tag:#263024}}
+:root[data-theme="dark"]{--bg:#151714;--card:#1f221e;--ink:#eceee8;--sub:#a3a79c;--line:#33372f;--acc:#8fc79a;--warn:#e7a35f;--tag:#263024}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Noto Sans KR",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:22px;margin:0 0 4px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:12px}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);padding:8px 0;display:flex;align-items:center;gap:10px}
+.prog{flex:1;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--acc);width:0}
+#cnt{font-size:13px;color:var(--sub);min-width:56px;text-align:right}
+button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;padding:4px 10px}
+.top{background:var(--card);border-left:4px solid var(--acc);border-radius:8px;padding:12px 14px;margin:10px 0 16px}
+.top b{color:var(--acc)}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin:14px 0}
+h2{font-size:17px;margin:0 0 8px}
+h2 small{font-weight:400;color:var(--sub);font-size:13px}
+label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-top:1px solid var(--line);cursor:pointer}
+label:first-of-type{border-top:0}
+input[type=checkbox]{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--acc)}
+input:checked+span{color:var(--sub);text-decoration:line-through}
+.note{font-size:13px;color:var(--sub);margin:6px 0 0}
+.warn{color:var(--warn);font-weight:700}
+.tag{display:inline-block;background:var(--tag);color:var(--acc);font-size:12px;border-radius:4px;padding:0 6px;margin-right:4px}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:480px}
+th,td{border-top:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
+th{color:var(--sub);font-weight:700}
+ul{margin:4px 0;padding-left:18px}
+a{color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+<h1>더현대 현장 조사 체크리스트</h1>
+<div class="meta">아프리카농장 팝업 · 더현대 서울 B2 CENTRAL · 12.31(목)–1.6(수) · 조사일 2026-12-03</div>
+
+<div class="top"><b>최우선</b> 기둥 실측 + 메인 통로 방향. 3D 시안과 A~D면 배치가 지금 이 두 가지를 가정으로 두고 있어요.<br>
+<span class="tag">확정</span>8.1×7.1m · 집기 1.8m · 기둥 벽 2.0m · 4면 판매(손님은 밖) · 안쪽 포장 · 직원 평일 6 / 주말 9</div>
+
+<div class="bar"><div class="prog"><i id="pg"></i></div><span id="cnt"></span><button id="reset" type="button">초기화</button></div>
+
+<section><h2>1. 실측 <small>최우선</small></h2>
+<label><input type="checkbox"><span>섬 실제 크기 (가이드: 8,100×7,100, "현장에 따라 변동 가능")</span></label>
+<label><input type="checkbox"><span>기둥 위치(섬 안 어디쯤) · 가로×세로 · 마감(거울인지)</span></label>
+<label><input type="checkbox"><span>전열 BOX · 바닥 콘센트 위치 <span class="warn">→ 전기 위치는 12/26까지 전달</span></span></label>
+<label><input type="checkbox"><span>천장 높이 · 그리드 · 스프링클러</span></label>
+</section>
+
+<section><h2>2. 동선 · 정면 정하기</h2>
+<label><input type="checkbox"><span>메인 통로 방향 (스타벅스 · 에스컬레이터 · 지하철 연결통로 기준) → A면(갤러리, 정면)과 D면(계산·포장)</span></label>
+<label><input type="checkbox"><span>섬 바깥 통로 폭 · 대기줄 세울 여유 (동선 1.2m, 카운터 앞 1.8m)</span></label>
+<label><input type="checkbox"><span>평일 시간대별 유동 인구 (연말 크리스마스 빌리지 시즌과 겹침)</span></label>
+</section>
+
+<section><h2>3. 지금 열린 팝업 관찰 <small>사진: 4면 + 먼 전경</small></h2>
+<label><input type="checkbox"><span>집기 실제 높이 · 카펫과 재료분리대 처리 · 기둥 감쌌는지</span></label>
+<label><input type="checkbox"><span>계산대 위치 · 직원 수</span></label>
+<label><input type="checkbox"><span>웨이팅 방식 (태블릿 / QR / 직원 접수) · 가능하면 쓰는 업체 물어보기</span></label>
+</section>
+
+<section><h2>4. 식물 환경</h2>
+<label><input type="checkbox"><span>조명 밝기 · 색감 (노란 꽃 + 초록 러그가 어떻게 보일지)</span></label>
+<label><input type="checkbox"><span>실내 온도 · 공조 바람이 직접 닿는지 (건조 · 냉기)</span></label>
+<label><input type="checkbox"><span>물 받을 곳 · 흙 청소 동선</span></label>
+</section>
+
+<section><h2>5. 반입 · 운영 공간</h2>
+<label><input type="checkbox"><span>P3 하역장 → B2 경로 · 엘리베이터 크기 · 대기 시간 (12월 밤 반입, 냉해)</span></label>
+<label><input type="checkbox"><span>직원 휴게실 · 화장실 · 재고 보관 위치</span></label>
+<label><input type="checkbox"><span>기둥 박스 안을 창고로 쓸 수 있는지</span></label>
+</section>
+
+<section><h2>6. 웨이팅</h2>
+<p class="note">업체 고르기보다 <b>백화점 자체 시스템을 써야 하는지</b> 먼저 물어보기. 현대백화점은 팝업에 자체 앱 예약·웨이팅을 운영해요.</p>
+<label><input type="checkbox"><span>MD: 현대 자체 웨이팅 필수인지, 외부 업체 써도 되는지</span></label>
+<label><input type="checkbox"><span>MD: 자체 시스템이면 태블릿·장비 지원 여부와 비용</span></label>
+<label><input type="checkbox"><span>MD: 대기줄 위치 (섬 둘레 / 지하철 연결통로)</span></label>
+<label><input type="checkbox"><span>현장: 섬 바깥에 접수 기기 세울 자리 + 충전용 콘센트</span></label>
+<label><input type="checkbox"><span>현장: 평일 낮 혼잡도로 웨이팅이 필요한지 판단 (기획상 기본은 자유 관람)</span></label>
+<p class="note">외부 업체를 써도 되면 고르는 후보 <span class="tag">12/1 조회 기준 · 요금 재확인 필요</span></p>
+<div class="tbl"><table>
+<tr><th>업체</th><th>방식</th><th>비용</th><th>메모</th></tr>
+<tr><td><b>팝가 웨이팅</b><br>(AI 1안)</td><td>태블릿 2대 + 스탠드 대여</td><td>프로모션: 이용료·장비 무료, 배송비만</td><td>콘텐츠 검수 승인(1~3영업일) 뒤 신청. 내 폰·태블릿으로도 가능</td></tr>
+<tr><td>나우웨이팅</td><td>태블릿</td><td>대여 월 13,000원, 팝업은 견적</td><td>더현대 서울에서 쓴 기록(2023)</td></tr>
+<tr><td>웨이팅큐 (백업)</td><td>QR, 우리 기기</td><td>10일 33,000원</td><td>장비 대여 없음</td></tr>
+</table></div>
+<p class="note"><span class="warn">광교 12/18 시작</span> → 팝가 쓰려면 12/4쯤까지 콘텐츠 등록. 두 팝업 다 팝가면 문의할 것: 광교·더현대 따로 등록? 12/24~12/31 사이 장비 계속 보유? 무료 알림톡 1,000건 월별 기준?<br>팝가 문의: popga@sweetspot.co.kr · 02-6951-0764</p>
+</section>
+
+<section><h2>7. MD에게 물어볼 것</h2>
+<label><input type="checkbox"><span>1.8m 제한에 좌대 위 식물 높이 포함? 기둥 래핑 2.0m 맞는지</span></label>
+<label><input type="checkbox"><span>현장 분갈이 · 흙 사용 가능? (C면 아농 화분 바가 여기에 달림)</span></label>
+<label><input type="checkbox"><span>러그 방염필증</span></label>
+<label><input type="checkbox"><span>설치일(12/30 폐점 후?) · 앞 브랜드 철거 시간</span></label>
+<label><input type="checkbox"><span>1/1 영업 여부 · 12/31 단축 영업 여부</span></label>
+<label><input type="checkbox"><span>최신 가이드 버전 (지금 가진 건 0818) · 계약 수수료</span></label>
+<label><input type="checkbox"><span>앱 푸시 자료 마감 (시작 7일 전 = 12/24, 소개 30자 · 750×750 · 750×412)</span></label>
+</section>
+
+<section><h2>8. 농장에 확인</h2>
+<label><input type="checkbox"><span>12.31~1.6에 꽃 핀 오소나 몇 점 확보 가능한지</span></label>
+</section>
+
+<p class="note">체크 상태는 이 폰 브라우저에만 저장돼요. 웨이팅 업체 정보는 12/1 조사 기준, 가이드 내용은 0818 버전 분석 기록 기준이에요.</p>
+</main>
+<script>
+const boxes=[...document.querySelectorAll('input[type=checkbox]')],K='hd-check-v1';
+let s=[];try{s=JSON.parse(localStorage.getItem(K))||[]}catch(e){}
+boxes.forEach((b,i)=>{b.checked=!!s[i];b.addEventListener('change',upd)});
+function upd(){const v=boxes.map(b=>b.checked);try{localStorage.setItem(K,JSON.stringify(v))}catch(e){}
+const n=v.filter(Boolean).length;document.getElementById('cnt').textContent=n+' / '+v.length;document.getElementById('pg').style.width=(n/v.length*100)+'%'}
+document.getElementById('reset').onclick=()=>{if(confirm('체크를 모두 지울까요?')){boxes.forEach(b=>b.checked=false);upd()}};
+upd();
+</script>
+</body>
+</html>
